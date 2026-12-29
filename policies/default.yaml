@@ -1,0 +1,3 @@
+version: 1
+allow: [inspect_target]
+deny: [click]

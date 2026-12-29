@@ -1,0 +1,15 @@
+[project]
+name = "actionguard"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["mcp==1.30.0", "pydantic==2.14.4", "PyYAML==6.0.5"]
+
+[project.scripts]
+actionguard = "actionguard.__main__:main"
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
